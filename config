@@ -1,0 +1,49 @@
+{
+  "layer": "top",
+  "position": "top",
+
+  "modules-left": [
+    "sway/workspaces"
+  ],
+
+  "modules-center": [
+  ],
+
+  "modules-right": [
+    "bluetooth",
+    "pulseaudio",
+    "custom/shutdown",
+    "custom/restart",
+    "clock"
+  ],
+
+  "bluetooth": {
+    "format": "{icon} {status}",
+    "format-connected": "󰂱 {device_alias}",
+    "format-disconnected": "󰂲",
+    "format-disabled": "󰂲",
+    "format-off": "󰂲",
+    "on-click": "blueman-manager"
+  },
+
+  "pulseaudio": {
+    "format": "{volume}%"
+  },
+
+  "clock": {
+    "format": "{:%Y-%m-%d %H:%M:%S}",
+    "interval": 1
+  },
+
+  "custom/shutdown": {
+    "format": "󰐥",
+    "tooltip": "Shutdown",
+    "on-click": "swaynag -t warning -m 'Shutdown system?' -b 'Shutdown' 'systemctl poweroff'"
+  },
+
+  "custom/restart": {
+    "format": "󰜉",
+    "tooltip": "Restart",
+    "on-click": "swaynag -t warning -m 'Restart system?' -b 'Restart' 'systemctl reboot'"
+  }
+}
