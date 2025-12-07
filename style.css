@@ -9,7 +9,7 @@ window#waybar {
     color: #e0e0e0;
 }
 
-#bluetooth, #pulseaudio, #clock, #custom-shutdown, #custom-restart {
+#bluetooth, #pulseaudio, #clock, #custom-shutdown, #custom-restart, #network {
     padding: 0 6px;
     margin: 0 2px;
     color: #f5f5f5;
@@ -25,6 +25,14 @@ window#waybar {
 
 #bluetooth {
     color: #a8d8ff;
+}
+
+#network {
+    color: #a6e3a1;
+}
+
+#network.disconnected {
+    color: #f38ba8;
 }
 
 #pulseaudio {
